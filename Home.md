@@ -1,0 +1,2 @@
+Hi!
+This is a wiki of [https://8files.net/](https://8files.net/) - secure and anonymous file sharing service. During 2018 we will become open source project to help us build a really coll secured file sharing feature.
